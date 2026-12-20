@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RockPaperScissor</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-secondary-subtle">
+    <section class="container-fluid text-center py-3">
+      <h2  style="text-align: center">
+        Rock,Paper,Scissor Game
+      </h2>
+
+      <div class="images-style">
+         <p id='displaypara' style="text-align: center; "></p>
+        <div class="d-flex justify-content-evenly imgcontainer py-2">
+          <img
+            src="rock.jpg"
+            id="rock"
+            alt="Rock"
+            class="border border-secondary rounded-circle"
+            width="150px"
+            height="130px"
+          />
+          <img
+            src="paper.jpg"
+            id="paper"
+            alt="Paper"
+            class="border border-secondary rounded-circle"
+            width="150px"
+            height="130px"
+          />
+          <img
+            src="scissor.jpg"
+            id="scissor"
+            alt="scissor"
+            class="border border-secondary rounded-circle"
+            width="150px"
+            height="130px"
+          />
+        </div>
+        <div class="d-flex justify-content-evenly px-5 my-3">
+          <div class="leftdiv">
+            <h4>User Scoring</h4>
+            <p class="fw-semibold">Score: <span id="userscore">0</span></p>
+          </div>
+          <div class="rightdiv">
+            <h4>Computer Scoring</h4>
+            <p class="fw-semibold">Score: <span id="compscore">0</span></p>
+          </div>
+        </div>
+        <p id="hidden-div"></p>
+         <div class="result text-center">
+        <button id="btn"class="btn btn-info text-white fw-semibold">Result</button>
+      </div>
+      </div>
+     
+    </section>
+    <script src="script.js"></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+.images-style{
+    margin:auto;
+    width: 650px;
+    background-color: #ffffff;
+    padding: 20px 20px;
+}
+.imgcontainer img{
+     cursor: pointer;
+    transition: 0.5s ease-in-out;
+
+}
+.imgcontainer  img:hover{
+    transform: scale(1.1);
+}
+#displaypara{
+    visibility: hidden;
+    height:24px;
+    margin-bottom: 0px;
+}
+#hidden-div{
+    visibility: hidden;
+    font-weight: 600;
+    font-size:20px;
+    color:#67c73f;
+}
